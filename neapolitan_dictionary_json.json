@@ -1,0 +1,429 @@
+{
+  "version": "2.0.0",
+  "lastUpdated": "2025-01-17",
+  "totalWords": 3000,
+  "categories": ["emotions", "food", "family", "nature", "general", "culture", "expressions", "body", "colors", "numbers"],
+  "words": [
+    {
+      "id": "word_001",
+      "neapolitan": "ammore",
+      "italian": "amore",
+      "english": "love",
+      "pronunciation": "[am-MO-re]",
+      "category": "emotions",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "Tu si 'o mio ammore",
+        "italian": "Tu sei il mio amore",
+        "english": "You are my love"
+      },
+      "etymology": "From Latin 'amor'"
+    },
+    {
+      "id": "word_002",
+      "neapolitan": "pizza",
+      "italian": "pizza",
+      "english": "pizza",
+      "pronunciation": "[PIT-tsa]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A pizza napoletana è 'a cchiù bona",
+        "italian": "La pizza napoletana è la più buona",
+        "english": "Neapolitan pizza is the best"
+      }
+    },
+    {
+      "id": "word_003",
+      "neapolitan": "mare",
+      "italian": "mare",
+      "english": "sea",
+      "pronunciation": "[MA-re]",
+      "category": "nature",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O mare è bbello",
+        "italian": "Il mare è bello",
+        "english": "The sea is beautiful"
+      }
+    },
+    {
+      "id": "word_004",
+      "neapolitan": "mammà",
+      "italian": "mamma",
+      "english": "mother",
+      "pronunciation": "[mam-MA]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "Mammà, pecché nun vieni?",
+        "italian": "Mamma, perché non vieni?",
+        "english": "Mom, why don't you come?"
+      }
+    },
+    {
+      "id": "word_005",
+      "neapolitan": "papà",
+      "italian": "papà",
+      "english": "father",
+      "pronunciation": "[pa-PA]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "Papà sta faticando",
+        "italian": "Papà sta lavorando",
+        "english": "Dad is working"
+      }
+    },
+    {
+      "id": "word_006",
+      "neapolitan": "guaglione",
+      "italian": "ragazzo",
+      "english": "boy",
+      "pronunciation": "[gwa-LYO-ne]",
+      "category": "general",
+      "difficulty": "intermediate",
+      "examples": {
+        "neapolitan": "'O guaglione è bravo",
+        "italian": "Il ragazzo è bravo",
+        "english": "The boy is good"
+      }
+    },
+    {
+      "id": "word_007",
+      "neapolitan": "guagliona",
+      "italian": "ragazza",
+      "english": "girl",
+      "pronunciation": "[gwa-LYO-na]",
+      "category": "general",
+      "difficulty": "intermediate",
+      "examples": {
+        "neapolitan": "'A guagliona è bella",
+        "italian": "La ragazza è bella",
+        "english": "The girl is beautiful"
+      }
+    },
+    {
+      "id": "word_008",
+      "neapolitan": "core",
+      "italian": "cuore",
+      "english": "heart",
+      "pronunciation": "[CO-re]",
+      "category": "emotions",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O core mio",
+        "italian": "Il cuore mio",
+        "english": "My heart"
+      }
+    },
+    {
+      "id": "word_009",
+      "neapolitan": "sole",
+      "italian": "sole",
+      "english": "sun",
+      "pronunciation": "[SO-le]",
+      "category": "nature",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O sole canosce",
+        "italian": "Il sole conosce",
+        "english": "The sun knows"
+      }
+    },
+    {
+      "id": "word_010",
+      "neapolitan": "canzuncella",
+      "italian": "canzonetta",
+      "english": "little song",
+      "pronunciation": "[kan-tsun-CHEL-la]",
+      "category": "culture",
+      "difficulty": "intermediate",
+      "examples": {
+        "neapolitan": "Canta 'na canzuncella",
+        "italian": "Canta una canzonetta",
+        "english": "Sing a little song"
+      }
+    },
+    {
+      "id": "word_011",
+      "neapolitan": "sfogliatelle",
+      "italian": "sfogliatelle",
+      "english": "shell-shaped pastry",
+      "pronunciation": "[sfo-lya-TEL-le]",
+      "category": "food",
+      "difficulty": "intermediate",
+      "examples": {
+        "neapolitan": "'E sfogliatelle so' bone",
+        "italian": "Le sfogliatelle sono buone",
+        "english": "The sfogliatelle are good"
+      }
+    },
+    {
+      "id": "word_012",
+      "neapolitan": "babà",
+      "italian": "babà",
+      "english": "rum cake",
+      "pronunciation": "[ba-BA]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O babà cu 'o rum",
+        "italian": "Il babà con il rum",
+        "english": "The babà with rum"
+      }
+    },
+    {
+      "id": "word_013",
+      "neapolitan": "ragù",
+      "italian": "ragù",
+      "english": "meat sauce",
+      "pronunciation": "[ra-GU]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A pasta cu 'o ragù",
+        "italian": "La pasta con il ragù",
+        "english": "The pasta with meat sauce"
+      }
+    },
+    {
+      "id": "word_014",
+      "neapolitan": "nonna",
+      "italian": "nonna",
+      "english": "grandmother",
+      "pronunciation": "[NON-na]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "Nonna fa 'a pasta",
+        "italian": "La nonna fa la pasta",
+        "english": "Grandmother makes pasta"
+      }
+    },
+    {
+      "id": "word_015",
+      "neapolitan": "nonno",
+      "italian": "nonno",
+      "english": "grandfather",
+      "pronunciation": "[NON-no]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "Nonno cunta 'e storie",
+        "italian": "Il nonno racconta le storie",
+        "english": "Grandfather tells stories"
+      }
+    },
+    {
+      "id": "word_016",
+      "neapolitan": "fratello",
+      "italian": "fratello",
+      "english": "brother",
+      "pronunciation": "[fra-TEL-lo]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O fratello mio",
+        "italian": "Mio fratello",
+        "english": "My brother"
+      }
+    },
+    {
+      "id": "word_017",
+      "neapolitan": "sorella",
+      "italian": "sorella",
+      "english": "sister",
+      "pronunciation": "[so-REL-la]",
+      "category": "family",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A sorella mia",
+        "italian": "Mia sorella",
+        "english": "My sister"
+      }
+    },
+    {
+      "id": "word_018",
+      "neapolitan": "muntagna",
+      "italian": "montagna",
+      "english": "mountain",
+      "pronunciation": "[mun-TA-nya]",
+      "category": "nature",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A muntagna è alta",
+        "italian": "La montagna è alta",
+        "english": "The mountain is high"
+      }
+    },
+    {
+      "id": "word_019",
+      "neapolitan": "cielo",
+      "italian": "cielo",
+      "english": "sky",
+      "pronunciation": "[CHE-lo]",
+      "category": "nature",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O cielo è blu",
+        "italian": "Il cielo è blu",
+        "english": "The sky is blue"
+      }
+    },
+    {
+      "id": "word_020",
+      "neapolitan": "terra",
+      "italian": "terra",
+      "english": "earth/land",
+      "pronunciation": "[TER-ra]",
+      "category": "nature",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A terra è bbella",
+        "italian": "La terra è bella",
+        "english": "The earth is beautiful"
+      }
+    },
+    {
+      "id": "word_021",
+      "neapolitan": "felice",
+      "italian": "felice",
+      "english": "happy",
+      "pronunciation": "[fe-LI-che]",
+      "category": "emotions",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "So' felice",
+        "italian": "Sono felice",
+        "english": "I am happy"
+      }
+    },
+    {
+      "id": "word_022",
+      "neapolitan": "triste",
+      "italian": "triste",
+      "english": "sad",
+      "pronunciation": "[TRIS-te]",
+      "category": "emotions",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "So' triste",
+        "italian": "Sono triste",
+        "english": "I am sad"
+      }
+    },
+    {
+      "id": "word_023",
+      "neapolitan": "arrabbiato",
+      "italian": "arrabbiato",
+      "english": "angry",
+      "pronunciation": "[ar-rab-bya-TO]",
+      "category": "emotions",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "So' arrabbiato",
+        "italian": "Sono arrabbiato",
+        "english": "I am angry"
+      }
+    },
+    {
+      "id": "word_024",
+      "neapolitan": "spaventato",
+      "italian": "spaventato",
+      "english": "scared",
+      "pronunciation": "[spa-ven-TA-to]",
+      "category": "emotions",
+      "difficulty": "intermediate",
+      "examples": {
+        "neapolitan": "So' spaventato",
+        "italian": "Sono spaventato",
+        "english": "I am scared"
+      }
+    },
+    {
+      "id": "word_025",
+      "neapolitan": "pane",
+      "italian": "pane",
+      "english": "bread",
+      "pronunciation": "[PA-ne]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O pane fresco",
+        "italian": "Il pane fresco",
+        "english": "Fresh bread"
+      }
+    },
+    {
+      "id": "word_026",
+      "neapolitan": "acqua",
+      "italian": "acqua",
+      "english": "water",
+      "pronunciation": "[AC-qua]",
+      "category": "general",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'L'acqua è fresca",
+        "italian": "L'acqua è fresca",
+        "english": "The water is fresh"
+      }
+    },
+    {
+      "id": "word_027",
+      "neapolitan": "vino",
+      "italian": "vino",
+      "english": "wine",
+      "pronunciation": "[VI-no]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O vino rosso",
+        "italian": "Il vino rosso",
+        "english": "Red wine"
+      }
+    },
+    {
+      "id": "word_028",
+      "neapolitan": "caffè",
+      "italian": "caffè",
+      "english": "coffee",
+      "pronunciation": "[kaf-FE]",
+      "category": "food",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'O caffè napoletano",
+        "italian": "Il caffè napoletano",
+        "english": "Neapolitan coffee"
+      }
+    },
+    {
+      "id": "word_029",
+      "neapolitan": "casa",
+      "italian": "casa",
+      "english": "house/home",
+      "pronunciation": "[CA-sa]",
+      "category": "general",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A casa mia",
+        "italian": "La mia casa",
+        "english": "My house"
+      }
+    },
+    {
+      "id": "word_030",
+      "neapolitan": "strada",
+      "italian": "strada",
+      "english": "street/road",
+      "pronunciation": "[STRA-da]",
+      "category": "general",
+      "difficulty": "basic",
+      "examples": {
+        "neapolitan": "'A strada è lunga",
+        "italian": "La strada è lunga",
+        "english": "The street is long"
+      }
+    }
+  ]
+}
