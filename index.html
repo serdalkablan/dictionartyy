@@ -843,7 +843,7 @@
             async loadFullWordDatabase() {
                 try {
                     // Try to load from external JSON file
-                    const response = await fetch('./data/neapolitan_dictionary.json');
+                    const response = await fetch('neapolitan_dictionary.json');
                     if (response.ok) {
                         const data = await response.json();
                         this.words = data.words || [];
@@ -1745,4 +1745,5 @@
   }
 </script>
 </body>
+
 </html>
